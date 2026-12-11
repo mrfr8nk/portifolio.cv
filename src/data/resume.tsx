@@ -1,5 +1,7 @@
+
 import { Icons } from "@/components/icons";
 import { HomeIcon, NotebookIcon } from "lucide-react";
+
 import { ReactLight } from "@/components/ui/svgs/reactLight";
 import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
 import { Typescript } from "@/components/ui/svgs/typescript";
@@ -13,36 +15,131 @@ import { Java } from "@/components/ui/svgs/java";
 import { Csharp } from "@/components/ui/svgs/csharp";
 
 export const DATA = {
+  // ==========================================
+  // PERSONAL INFORMATION
+  // ==========================================
+
   name: "Darrell Mucheri",
   initials: "DM",
-  url: "https://mrfrank.cv",
-  location: "Harare, Zimbabwe",
-  locationLink: "https://www.google.com/maps/place/harare",
+
+  url: "https://www.darrellmucheri.com",
+
+  location: "Chitungwiza, Zimbabwe",
+
+  locationLink:
+    "https://www.google.com/maps/place/Chitungwiza",
+
   description:
-    "Software Engineer turned Entrepreneur. I love building things and helping people. Very active on Telegram.",
+    "Software Developer, Founder & Technology Entrepreneur. Building software, AI products, developer tools and digital infrastructure.",
+
   summary:
-    "At the end of 2022, I quit my job as a software engineer to go fulltime into building and scaling my own SaaS businesses. In the past, [I pursued a double degree in computer science and business](/#education), [interned at big tech companies in Silicon Valley](https://www.youtube.com/watch?v=d-LJ2e5qKdE), and [competed in over 21 hackathons for fun](/#hackathons). I also had the pleasure of being a part of the first ever in-person cohort of buildspace called [buildspace sf1](https://buildspace.so/sf1).",
+    "I'm Darrell Mucheri, a software developer and technology entrepreneur from Zimbabwe. I enjoy turning ideas into real products, solving complex problems and building technology that makes a difference. I'm the founder of Synapex, a technology venture focused on software engineering, AI solutions, SaaS platforms, mobile applications and digital infrastructure. I'm also involved in building Fundo AI, an educational AI assistant designed around Zimbabwe's ZIMSEC curriculum, and SUBZERO MD, a multi-device WhatsApp automation platform. My interests span full-stack development, backend engineering, artificial intelligence, cloud infrastructure, DevOps, networking and entrepreneurship. I enjoy experimenting with emerging technologies and taking projects from an initial idea through architecture, development and deployment. Outside software engineering, I'm involved in technology communities, hackathons and student leadership. I currently study Mathematics, Physics and Chemistry at A-Level at St Mary's High School, where I serve as a Senior Prefect. I believe the best way to learn technology is to build, experiment, collaborate and ship.",
+
   avatarUrl: "/me.png",
+
+  // ==========================================
+  // TECHNICAL SKILLS
+  // ==========================================
+
   skills: [
+    // Programming languages
+    { name: "JavaScript", icon: Nodejs },
+    { name: "TypeScript", icon: Typescript },
+    { name: "Python", icon: Python },
+    { name: "Java", icon: Java },
+    { name: "Go", icon: Golang },
+    { name: "C#", icon: Csharp },
+
+    // Frontend development
     { name: "React", icon: ReactLight },
     { name: "Next.js", icon: NextjsIconDark },
-    { name: "Typescript", icon: Typescript },
+    { name: "Vite" },
+    { name: "HTML5" },
+    { name: "CSS3" },
+    { name: "Tailwind CSS" },
+    { name: "Jetpack Compose" },
+
+    // Backend development
     { name: "Node.js", icon: Nodejs },
-    { name: "Python", icon: Python },
-    { name: "Go", icon: Golang },
-    { name: "Postgres", icon: Postgresql },
+    { name: "Express.js" },
+    { name: "REST APIs" },
+    { name: "Baileys" },
+    { name: "API Integration" },
+    { name: "Authentication Systems" },
+
+    // Databases
+    { name: "PostgreSQL", icon: Postgresql },
+    { name: "MongoDB" },
+    { name: "MySQL" },
+    { name: "Firebase" },
+    { name: "Supabase" },
+    { name: "Redis" },
+
+    // DevOps and infrastructure
     { name: "Docker", icon: Docker },
     { name: "Kubernetes", icon: Kubernetes },
-    { name: "Java", icon: Java },
-    { name: "C++", icon: Csharp },
+    { name: "Linux" },
+    { name: "Nginx" },
+    { name: "Git" },
+    { name: "GitHub" },
+    { name: "GitHub Actions" },
+    { name: "PM2" },
+    { name: "CI/CD" },
+    { name: "VPS Management" },
+
+    // Cloud and networking
+    { name: "AWS" },
+    { name: "Cloudflare" },
+    { name: "Cloudflare R2" },
+    { name: "Cloudflare DNS" },
+    { name: "CDN Infrastructure" },
+    { name: "DNS" },
+    { name: "Networking" },
+    { name: "Vercel" },
+    { name: "Render" },
+
+    // Mobile development
+    { name: "Kotlin" },
+    { name: "Android Development" },
+    { name: "Jetpack Compose" },
+    { name: "Firebase Authentication" },
+
+    // Artificial intelligence
+    { name: "AI Integration" },
+    { name: "LLM APIs" },
+    { name: "Google Gemini" },
+    { name: "OpenAI APIs" },
+    { name: "Claude APIs" },
+    { name: "AI Automation" },
+    { name: "Retrieval Systems" },
   ],
+
+  // ==========================================
+  // NAVIGATION
+  // ==========================================
+
   navbar: [
-    { href: "/", icon: HomeIcon, label: "Home" },
-    { href: "/blog", icon: NotebookIcon, label: "Blog" },
+    {
+      href: "/",
+      icon: HomeIcon,
+      label: "Home",
+    },
+    {
+      href: "/blog",
+      icon: NotebookIcon,
+      label: "Blog",
+    },
   ],
+
+  // ==========================================
+  // CONTACT INFORMATION
+  // ==========================================
+
   contact: {
     email: "darrelmucheri@gmail.com",
-    tel: "+263719647303",
+
+    tel: "+263719646303",
+
     social: {
       GitHub: {
         name: "GitHub",
@@ -53,647 +150,523 @@ export const DATA = {
 
       LinkedIn: {
         name: "LinkedIn",
-        url: "https://dub.sh/dillion-linkedin",
+        url: "https://www.linkedin.com/in/darrell-mucheri",
         icon: Icons.linkedin,
-
         navbar: true,
       },
+
+      Website: {
+        name: "Personal Website",
+        url: "https://www.darrellmucheri.com",
+        icon: Icons.globe,
+        navbar: true,
+      },
+
+      Synapex: {
+        name: "Synapex",
+        url: "https://synapex.co.zw",
+        icon: Icons.globe,
+        navbar: false,
+      },
+
       X: {
         name: "X",
-        url: "https://dub.sh/dillion-twitter",
+        url: "https://x.com/mrfr8nk",
         icon: Icons.x,
+        navbar: false,
+      },
 
-        navbar: true,
-      },
-      Youtube: {
-        name: "Youtube",
-        url: "https://dub.sh/dillion-youtube",
-        icon: Icons.youtube,
-        navbar: true,
-      },
       email: {
         name: "Send Email",
-        url: "#",
+        url: "mailto:darrelmucheri@gmail.com",
         icon: Icons.email,
-
         navbar: false,
       },
     },
   },
 
+  // ==========================================
+  // WORK & LEADERSHIP EXPERIENCE
+  // ==========================================
+
   work: [
     {
-      company: "Atomic Finance",
-      href: "https://atomic.finance",
-      badges: [],
+      company: "Synapex",
+      href: "https://synapex.co.zw",
+      badges: ["Founder"],
+      location: "Zimbabwe",
+      title: "Founder & Software Developer",
+      logoUrl: "/synapex.png",
+      start: "2025",
+      end: "Present",
+      description:
+        "Founded Synapex, a technology venture focused on designing, developing and delivering modern digital solutions. Working across software engineering, web development, mobile applications, AI products, SaaS platforms, UI/UX design, automation and digital infrastructure. Responsible for product development, technical architecture, implementation, deployment and exploring opportunities to turn software ideas into sustainable businesses.",
+    },
+
+    {
+      company: "Fundo Labs",
+      href: "https://fundo.ai",
+      badges: ["Co-Founder"],
+      location: "Zimbabwe",
+      title: "Co-Founder & Software Developer",
+      logoUrl: "/fundo.png",
+      start: "2026",
+      end: "Present",
+      description:
+        "Co-building Fundo AI, an educational technology platform designed to make AI-powered learning accessible to Zimbabwean students. Focused on building a ZIMSEC-aligned educational assistant with AI tutoring, PDF and document analysis, voice-note understanding, image generation and educational project generation. Working on backend architecture, AI integrations, databases, product functionality and subscription-based monetization.",
+    },
+
+    {
+      company: "SUBZERO MD",
+      href: "https://subzero.mrfrankofc.com",
+      badges: ["Creator"],
       location: "Remote",
-      title: "Bitcoin Protocol Engineer",
-      logoUrl: "/atomic.png",
-      start: "May 2021",
-      end: "Oct 2022",
+      title: "Creator & Backend Developer",
+      logoUrl: "/subzero.png",
+      start: "2024",
+      end: "Present",
       description:
-        "Implemented the Bitcoin discreet log contract (DLC) protocol specifications as an open source Typescript SDK. Dockerized all microservices and setup production kubernetes cluster. Architected a data lake using AWS S3 and Athena for historical backtesting of bitcoin trading strategies. Built a mobile app using react native and typescript.",
+        "Created and developed SUBZERO MD, a multi-device WhatsApp automation platform built with Node.js and the Baileys library. Worked on command systems, session management, automation, message handling, modular architecture, integrations and production deployment. Maintains and develops the platform while exploring new capabilities and improvements.",
     },
+
     {
-      company: "Shopify",
-      badges: [],
-      href: "https://shopify.com",
-      location: "Remote",
-      title: "Software Engineer",
-      logoUrl: "/shopify.svg",
-      start: "January 2021",
-      end: "April 2021",
+      company: "Independent Software Engineering",
+      href: "https://github.com/mrfr8nk",
+      badges: ["Independent"],
+      location: "Zimbabwe / Remote",
+      title: "Software Developer",
+      logoUrl: "/me.png",
+      start: "2023",
+      end: "Present",
       description:
-        "Implemented a custom Kubernetes controller in Go to automate the deployment of MySQL and ProxySQL custom resources in order to enable 2,000+ internal developers to instantly deploy their app databases to production. Wrote several scripts in Go to automate MySQL database failovers while maintaining master-slave replication topologies and keeping Zookeeper nodes consistent with changes.",
+        "Developing independent software projects and experimenting with modern technologies. Experience includes full-stack applications, backend services, APIs, database design, cloud deployments, Docker, Linux administration, VPS infrastructure, Nginx configuration, automation and AI integrations. Focused on building practical systems and improving engineering skills through hands-on development.",
     },
+
     {
-      company: "Nvidia",
-      href: "https://nvidia.com/",
-      badges: [],
-      location: "Santa Clara, CA",
-      title: "Software Engineer",
-      logoUrl: "/nvidia.png",
-      start: "January 2020",
-      end: "April 2020",
+      company: "St Mary's High School",
+      href: "",
+      badges: ["Leadership"],
+      location: "Chitungwiza, Zimbabwe",
+      title: "Senior Prefect",
+      logoUrl: "/stmarys.png",
+      start: "2026",
+      end: "Present",
       description:
-        "Architected and wrote the entire MVP of the GeForce Now Cloud Gaming internal admin and A/B testing dashboard using React, Redux, TypeScript, and Python.",
-    },
-    {
-      company: "Splunk",
-      href: "https://splunk.com",
-      badges: [],
-      location: "San Jose, CA",
-      title: "Software Engineer",
-      logoUrl: "/splunk.svg",
-      start: "January 2019",
-      end: "April 2019",
-      description:
-        "Co-developed a prototype iOS app with another intern in Swift for the new Splunk Phantom security orchestration product (later publicly demoed and launched at .conf annual conference in Las Vegas). Implemented a realtime service for the iOS app in Django (Python) and C++; serialized data using protobufs transmitted over gRPC resulting in an approximate 500% increase in data throughput.",
-    },
-    {
-      company: "Lime",
-      href: "https://li.me/",
-      badges: [],
-      location: "San Francisco, CA",
-      title: "Software Engineer",
-      logoUrl: "/lime.svg",
-      start: "January 2018",
-      end: "April 2018",
-      description:
-        "Proposed and implemented an internal ruby API for sending/receiving commands to scooters over LTE networks. Developed a fully automated bike firmware update system to handle asynchronous firmware updates of over 100,000+ scooters worldwide, and provide progress reports in real-time using React, Ruby on Rails, PostgreSQL and AWS EC2 saving hundreds of developer hours.",
-    },
-    {
-      company: "Mitre Media",
-      href: "https://mitremedia.com/",
-      badges: [],
-      location: "Toronto, ON",
-      title: "Software Engineer",
-      logoUrl: "/mitremedia.png",
-      start: "May 2017",
-      end: "August 2017",
-      description:
-        "Designed and implemented a robust password encryption and browser cookie storage system in Ruby on Rails. Leveraged the Yahoo finance API to develop the dividend.com equity screener",
+        "Serving in student leadership at St Mary's High School. Supporting school administration, student coordination, discipline, communication and leadership initiatives while balancing academic responsibilities and technology projects.",
     },
   ],
+
+  // ==========================================
+  // EDUCATION
+  // ==========================================
+
   education: [
     {
-      school: "Buildspace",
-      href: "https://buildspace.so",
-      degree: "s3, s4, sf1, s5",
-      logoUrl: "/buildspace.jpg",
-      start: "2023",
-      end: "2024",
-    },
-    {
-      school: "University of Waterloo",
-      href: "https://uwaterloo.ca",
-      degree: "Bachelor's Degree of Computer Science (BCS)",
-      logoUrl: "/waterloo.png",
-      start: "2016",
-      end: "2021",
-    },
-    {
-      school: "Wilfrid Laurier University",
-      href: "https://wlu.ca",
-      degree: "Bachelor's Degree of Business Administration (BBA)",
-      logoUrl: "/laurier.png",
-      start: "2016",
-      end: "2021",
-    },
-    {
-      school: "International Baccalaureate",
-      href: "https://ibo.org",
-      degree: "IB Diploma",
-      logoUrl: "/ib.png",
-      start: "2012",
-      end: "2016",
+      school: "St Mary's High School",
+      href: "",
+      degree:
+        "Advanced Level - Mathematics, Physics & Chemistry",
+      logoUrl: "/stmarys.png",
+      start: "2025",
+      end: "Present",
     },
   ],
+
+  // ==========================================
+  // PROJECTS
+  // ==========================================
+
   projects: [
     {
-      title: "Chat Collect",
-      href: "https://chatcollect.com",
-      dates: "Jan 2024 - Feb 2024",
+      title: "Fundo AI",
+      href: "https://fundo.ai",
+      dates: "2026 - Present",
       active: true,
+
       description:
-        "With the release of the [OpenAI GPT Store](https://openai.com/blog/introducing-the-gpt-store), I decided to build a SaaS which allows users to collect email addresses from their GPT users. This is a great way to build an audience and monetize your GPT API usage.",
+        "An AI-powered educational assistant built to support Zimbabwean students. Designed around the ZIMSEC curriculum, Fundo AI brings together intelligent tutoring, document analysis, voice-note understanding, AI image generation and educational project creation. The platform aims to make quality learning assistance more accessible through conversational AI and WhatsApp.",
+
       technologies: [
-        "Next.js",
-        "Typescript",
-        "PostgreSQL",
-        "Prisma",
-        "TailwindCSS",
-        "Stripe",
-        "Shadcn UI",
-        "Magic UI",
+        "JavaScript",
+        "Node.js",
+        "AI APIs",
+        "Google Gemini",
+        "MongoDB",
+        "WhatsApp",
+        "Cloud Infrastructure",
+        "PDF Processing",
       ],
+
       links: [
         {
           type: "Website",
-          href: "https://chatcollect.com",
+          href: "https://fundo.ai",
           icon: <Icons.globe className="size-3" />,
         },
       ],
+
       image: "",
-      video:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/chat-collect.mp4",
+      video: "",
     },
+
     {
-      title: "Magic UI",
-      href: "https://magicui.design",
-      dates: "June 2023 - Present",
+      title: "SUBZERO MD",
+      href: "https://subzero.mrfrankofc.com",
+      dates: "2024 - Present",
       active: true,
+
       description:
-        "Designed, developed and sold animated UI components for developers.",
+        "A multi-device WhatsApp automation platform designed to provide automated interactions, messaging utilities, command execution and extensible integrations. Built using Node.js and Baileys with a modular architecture. Includes session management, bot commands, automation features and a web-based pairing experience.",
+
       technologies: [
-        "Next.js",
-        "Typescript",
-        "PostgreSQL",
-        "Prisma",
-        "TailwindCSS",
-        "Stripe",
-        "Shadcn UI",
-        "Magic UI",
+        "Node.js",
+        "JavaScript",
+        "Baileys",
+        "MongoDB",
+        "REST APIs",
+        "HTML",
+        "CSS",
+        "Linux",
+        "PM2",
       ],
+
       links: [
         {
           type: "Website",
-          href: "https://magicui.design",
+          href: "https://subzero.mrfrankofc.com",
           icon: <Icons.globe className="size-3" />,
         },
         {
-          type: "Source",
-          href: "https://github.com/magicuidesign/magicui",
+          type: "GitHub",
+          href: "https://github.com/mrfr8nk",
           icon: <Icons.github className="size-3" />,
         },
       ],
+
       image: "",
-      video: "https://cdn.magicui.design/bento-grid.mp4",
+      video: "",
     },
+
     {
-      title: "llm.report",
-      href: "https://llm.report",
-      dates: "April 2023 - September 2023",
+      title: "Synapex",
+      href: "https://synapex.co.zw",
+      dates: "2025 - Present",
       active: true,
+
       description:
-        "Developed an open-source logging and analytics platform for OpenAI: Log your ChatGPT API requests, analyze costs, and improve your prompts.",
+        "A technology venture focused on building digital products and delivering modern technology solutions. Areas of focus include custom software development, web applications, mobile applications, AI tools, SaaS platforms, UI/UX engineering, WhatsApp automation, cloud infrastructure and school management systems.",
+
       technologies: [
-        "Next.js",
-        "Typescript",
-        "PostgreSQL",
-        "Prisma",
-        "TailwindCSS",
-        "Shadcn UI",
-        "Magic UI",
-        "Stripe",
-        "Cloudflare Workers",
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Python",
+        "Supabase",
+        "MongoDB",
+        "Cloudflare",
+        "Vite",
       ],
+
       links: [
         {
           type: "Website",
-          href: "https://llm.report",
+          href: "https://synapex.co.zw",
           icon: <Icons.globe className="size-3" />,
         },
         {
-          type: "Source",
-          href: "https://github.com/dillionverma/llm.report",
+          type: "GitHub",
+          href: "https://github.com/mrfr8nk",
           icon: <Icons.github className="size-3" />,
         },
       ],
+
       image: "",
-      video: "https://cdn.llm.report/openai-demo.mp4",
+      video: "",
     },
+
     {
-      title: "Automatic Chat",
-      href: "https://automatic.chat",
-      dates: "April 2023 - March 2024",
-      active: true,
+      title: "Wiremit Transfer Service",
+      href: "https://github.com/mrfr8nk/wireremitt",
+      dates: "December 2026",
+      active: false,
+
       description:
-        "Developed an AI Customer Support Chatbot which automatically responds to customer support tickets using the latest GPT models.",
+        "A financial transfer service developed as part of the Wiremit Graduate Trainee Engineering take-home practical. Implemented transfer functionality, fee calculation, input validation, PostgreSQL persistence, API endpoints and automated tests. Applied financial calculation rules using integer cents to avoid floating-point precision problems. Containerized the application and database using Docker Compose.",
+
       technologies: [
-        "Next.js",
-        "Typescript",
+        "Node.js",
+        "JavaScript",
         "PostgreSQL",
-        "Prisma",
-        "TailwindCSS",
-        "Shadcn UI",
-        "Magic UI",
-        "Stripe",
-        "Cloudflare Workers",
+        "Docker",
+        "Docker Compose",
+        "REST APIs",
+        "SQL",
+        "Automated Testing",
       ],
+
+      links: [
+        {
+          type: "GitHub",
+          href: "https://github.com/mrfr8nk/wireremitt",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+
+      image: "",
+      video: "",
+    },
+
+    {
+      title: "Madii",
+      href: "https://github.com/mrfr8nk",
+      dates: "2026 - Present",
+      active: true,
+
+      description:
+        "A native Android social networking application concept focused on a premium, minimalist and Apple-inspired user experience. Exploring modern Android development with Jetpack Compose, Material 3, MVVM architecture, authentication, database integration, navigation and real-time social features. The visual direction explores a Dusk-inspired liquid glass interface.",
+
+      technologies: [
+        "Kotlin",
+        "Jetpack Compose",
+        "Material 3",
+        "Firebase",
+        "Android",
+        "MVVM",
+        "Room",
+        "Coroutines",
+      ],
+
+      links: [
+        {
+          type: "GitHub",
+          href: "https://github.com/mrfr8nk",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+
+      image: "",
+      video: "",
+    },
+
+    {
+      title: "Subzero Nodes",
+      href: "https://github.com/mrfr8nk",
+      dates: "2026 - Present",
+      active: true,
+
+      description:
+        "A hosting and infrastructure platform concept focused on making application deployment and server management more accessible. Exploring VPS-powered hosting, application management, domain configuration, reverse proxies, deployment automation, resource monitoring and developer infrastructure.",
+
+      technologies: [
+        "Node.js",
+        "Docker",
+        "Linux",
+        "Nginx",
+        "VPS",
+        "Cloudflare",
+        "JavaScript",
+        "REST APIs",
+      ],
+
+      links: [
+        {
+          type: "GitHub",
+          href: "https://github.com/mrfr8nk",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+
+      image: "",
+      video: "",
+    },
+
+    {
+      title: "Synapex School Management System",
+      href: "https://stmarys.synapex.co.zw",
+      dates: "2026",
+      active: true,
+
+      description:
+        "A school management system project developed under the Synapex brand. Focused on modernizing school administration through digital workflows, student management, administrative tools and centralized school information. Developed as a practical school technology solution and demonstration platform.",
+
+      technologies: [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Supabase",
+        "PostgreSQL",
+        "Tailwind CSS",
+        "REST APIs",
+      ],
+
       links: [
         {
           type: "Website",
-          href: "https://automatic.chat",
+          href: "https://stmarys.synapex.co.zw",
           icon: <Icons.globe className="size-3" />,
         },
       ],
+
       image: "",
-      video:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/automatic-chat.mp4",
+      video: "",
+    },
+
+    {
+      title: "ZIMSEC Knowledge Engine",
+      href: "https://fundo.ai",
+      dates: "2026 - Present",
+      active: true,
+
+      description:
+        "An educational knowledge infrastructure initiative for Fundo AI. Focused on organizing ZIMSEC educational materials, extracting questions from examination papers, tagging content by subject and topic, and building structured information that can support retrieval-based educational assistance and curriculum-aligned responses.",
+
+      technologies: [
+        "Python",
+        "JavaScript",
+        "AI APIs",
+        "Document Processing",
+        "RAG",
+        "Vector Search",
+        "Data Processing",
+      ],
+
+      links: [
+        {
+          type: "Website",
+          href: "https://fundo.ai",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+
+      image: "",
+      video: "",
+    },
+
+    {
+      title: "domxploit",
+      href: "https://github.com/mrfr8nk",
+      dates: "2026",
+      active: true,
+
+      description:
+        "A Python package project focused on domain-related utilities and technical experimentation. Part of my independent open-source development work exploring Python packaging, reusable tools and developer-focused utilities.",
+
+      technologies: [
+        "Python",
+        "Package Development",
+        "CLI",
+        "Git",
+        "GitHub",
+      ],
+
+      links: [
+        {
+          type: "GitHub",
+          href: "https://github.com/mrfr8nk",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+
+      image: "",
+      video: "",
+    },
+
+    {
+      title: "VPS Deployment Platform",
+      href: "https://github.com/mrfr8nk",
+      dates: "2026 - Present",
+      active: true,
+
+      description:
+        "An ongoing developer infrastructure concept inspired by platforms such as Render. The goal is to simplify application deployment by accepting a Git repository, detecting the application stack, identifying Docker requirements, configuring environment variables, building and deploying applications to a VPS, and providing live deployment logs.",
+
+      technologies: [
+        "Node.js",
+        "Docker",
+        "Linux",
+        "GitHub",
+        "Nginx",
+        "REST APIs",
+        "WebSockets",
+        "VPS Infrastructure",
+      ],
+
+      links: [
+        {
+          type: "GitHub",
+          href: "https://github.com/mrfr8nk",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+
+      image: "",
+      video: "",
+    },
+
+    {
+      title: "Cloudflare R2 Infrastructure",
+      href: "https://synapex.co.zw",
+      dates: "2026 - Present",
+      active: true,
+
+      description:
+        "Exploring object storage and content delivery infrastructure using Cloudflare R2. Working on storage architecture, asset delivery, custom domains, CDN integration and infrastructure for serving digital resources and application assets.",
+
+      technologies: [
+        "Cloudflare R2",
+        "Cloudflare CDN",
+        "DNS",
+        "Object Storage",
+        "CDN",
+        "Infrastructure",
+      ],
+
+      links: [
+        {
+          type: "Website",
+          href: "https://synapex.co.zw",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+
+      image: "",
+      video: "",
     },
   ],
+
+  // ==========================================
+  // HACKATHONS & COMMUNITY
+  // ==========================================
+
   hackathons: [
     {
-      title: "Hack Western 5",
-      dates: "November 23rd - 25th, 2018",
-      location: "London, Ontario",
+      title: "Campfire Marondera Game Jam",
+      dates: "February 28 - March 1, 2026",
+      location: "St Mary's High School, Zengeza 1, Zimbabwe",
+
       description:
-        "Developed a mobile application which delivered bedtime stories to children using augmented reality.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-western.png",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2019/mlh-trust-badge-2019-white.svg",
+        "A game development event bringing together developers and technology enthusiasts to explore game development, creative problem-solving and collaborative software development. Hosted at St Mary's High School.",
+
+      image: "",
       links: [],
     },
+
     {
-      title: "Hack The North",
-      dates: "September 14th - 16th, 2018",
-      location: "Waterloo, Ontario",
+      title: "Synapex Hackathons",
+      dates: "2026 - Present",
+      location: "Zimbabwe",
+
       description:
-        "Developed a mobile application which delivers university campus wide events in real time to all students.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-the-north.png",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2019/mlh-trust-badge-2019-white.svg",
-      links: [],
-    },
-    {
-      title: "FirstNet Public Safety Hackathon",
-      dates: "March 23rd - 24th, 2018",
-      location: "San Francisco, California",
-      description:
-        "Developed a mobile application which communcicates a victims medical data from inside an ambulance to doctors at hospital.",
-      icon: "public",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/firstnet.png",
-      links: [],
-    },
-    {
-      title: "DeveloperWeek Hackathon",
-      dates: "February 3rd - 4th, 2018",
-      location: "San Francisco, California",
-      description:
-        "Developed a web application which aggregates social media data regarding cryptocurrencies and predicts future prices.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/developer-week.jpg",
+        "A developer community initiative associated with Synapex, focused on creating opportunities for developers to collaborate, build projects, explore emerging technologies and participate in hackathon-style activities. Includes community engagement and collaboration with Hack Club.",
+
+      image: "",
+
       links: [
         {
-          title: "Github",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/cryptotrends/cryptotrends",
-        },
-      ],
-    },
-    {
-      title: "HackDavis",
-      dates: "January 20th - 21st, 2018",
-      location: "Davis, California",
-      description:
-        "Developed a mobile application which allocates a daily carbon emission allowance to users to move towards a sustainable environment.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-davis.png",
-      win: "Best Data Hack",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2018/white.svg",
-      links: [
-        {
-          title: "Devpost",
+          title: "Synapex",
           icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://devpost.com/software/my6footprint",
-        },
-        {
-          title: "ML",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/Wallet6/my6footprint-machine-learning",
-        },
-        {
-          title: "iOS",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/Wallet6/CarbonWallet",
-        },
-        {
-          title: "Server",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/Wallet6/wallet6-server",
-        },
-      ],
-    },
-    {
-      title: "ETH Waterloo",
-      dates: "October 13th - 15th, 2017",
-      location: "Waterloo, Ontario",
-      description:
-        "Developed a blockchain application for doctors and pharmacists to perform trustless transactions and prevent overdosage in patients.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/eth-waterloo.png",
-      links: [
-        {
-          title: "Organization",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/ethdocnet",
-        },
-      ],
-    },
-    {
-      title: "Hack The North",
-      dates: "September 15th - 17th, 2017",
-      location: "Waterloo, Ontario",
-      description:
-        "Developed a virtual reality application allowing users to see themselves in third person.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-the-north.png",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
-      links: [
-        {
-          title: "Streamer Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/justinmichaud/htn2017",
-        },
-        {
-          title: "Client Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/RTSPClient",
-        },
-      ],
-    },
-    {
-      title: "Hack The 6ix",
-      dates: "August 26th - 27th, 2017",
-      location: "Toronto, Ontario",
-      description:
-        "Developed an open platform for people shipping items to same place to combine shipping costs and save money.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-the-6ix.jpg",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/ShareShip/ShareShip",
-        },
-        {
-          title: "Site",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://share-ship.herokuapp.com/",
-        },
-      ],
-    },
-    {
-      title: "Stupid Hack Toronto",
-      dates: "July 23rd, 2017",
-      location: "Toronto, Ontario",
-      description:
-        "Developed a chrome extension which tracks which facebook profiles you have visited and immediately texts your girlfriend if you visited another girls page.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/stupid-hackathon.png",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/nsagirlfriend/nsagirlfriend",
-        },
-      ],
-    },
-    {
-      title: "Global AI Hackathon - Toronto",
-      dates: "June 23rd - 25th, 2017",
-      location: "Toronto, Ontario",
-      description:
-        "Developed a python library which can be imported to any python game and change difficulty of the game based on real time emotion of player. Uses OpenCV and webcam for facial recognition, and a custom Machine Learning Model trained on a [Kaggle Emotion Dataset](https://www.kaggle.com/c/challenges-in-representation-learning-facial-expression-recognition-challenge/leaderboard) using [Tensorflow](https://www.tensorflow.org/Tensorflow) and [Keras](https://keras.io/). This project recieved 1st place prize at the Global AI Hackathon - Toronto and was also invited to demo at [NextAI Canada](https://www.nextcanada.com/next-ai).",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/global-ai-hackathon.jpg",
-      win: "1st Place Winner",
-      links: [
-        {
-          title: "Article",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://syncedreview.com/2017/06/26/global-ai-hackathon-in-toronto/",
-        },
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/TinySamosas/",
-        },
-      ],
-    },
-    {
-      title: "McGill AI for Social Innovation Hackathon",
-      dates: "June 17th - 18th, 2017",
-      location: "Montreal, Quebec",
-      description:
-        "Developed realtime facial microexpression analyzer using AI",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/ai-for-social-good.jpg",
-      links: [],
-    },
-    {
-      title: "Open Source Circular Economy Days Hackathon",
-      dates: "June 10th, 2017",
-      location: "Toronto, Ontario",
-      description:
-        "Developed a custom admin interface for food waste startup <a href='http://genecis.co/'>Genecis</a> to manage their data and provide analytics.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/open-source-circular-economy-days.jpg",
-      win: "1st Place Winner",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/genecis",
-        },
-      ],
-    },
-    {
-      title: "Make School's Student App Competition 2017",
-      dates: "May 19th - 21st, 2017",
-      location: "International",
-      description: "Improved PocketDoc and submitted to online competition",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/make-school-hackathon.png",
-      win: "Top 10 Finalist | Honourable Mention",
-      links: [
-        {
-          title: "Medium Article",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://medium.com/make-school/the-winners-of-make-schools-student-app-competition-2017-a6b0e72f190a",
-        },
-        {
-          title: "Devpost",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://devpost.com/software/pocketdoc-react-native",
-        },
-        {
-          title: "YouTube",
-          icon: <Icons.youtube className="h-4 w-4" />,
-          href: "https://www.youtube.com/watch?v=XwFdn5Rmx68",
-        },
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/pocketdoc-react-native",
-        },
-      ],
-    },
-    {
-      title: "HackMining",
-      dates: "May 12th - 14th, 2017",
-      location: "Toronto, Ontario",
-      description: "Developed neural network to optimize a mining process",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-mining.png",
-      links: [],
-    },
-    {
-      title: "Waterloo Equithon",
-      dates: "May 5th - 7th, 2017",
-      location: "Waterloo, Ontario",
-      description:
-        "Developed Pocketdoc, an app in which you take a picture of a physical wound, and the app returns common solutions or cures to the injuries or diseases.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/waterloo-equithon.png",
-      links: [
-        {
-          title: "Devpost",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://devpost.com/software/pocketdoc-react-native",
-        },
-        {
-          title: "YouTube",
-          icon: <Icons.youtube className="h-4 w-4" />,
-          href: "https://www.youtube.com/watch?v=XwFdn5Rmx68",
-        },
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/pocketdoc-react-native",
-        },
-      ],
-    },
-    {
-      title: "SpaceApps Waterloo",
-      dates: "April 28th - 30th, 2017",
-      location: "Waterloo, Ontario",
-      description:
-        "Developed Earthwatch, a web application which allows users in a plane to virtually see important points of interest about the world below them. They can even choose to fly away from their route and then fly back if they choose. Special thanks to CesiumJS for providing open source world and plane models.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/space-apps.png",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/earthwatch",
-        },
-      ],
-    },
-    {
-      title: "MHacks 9",
-      dates: "March 24th - 26th, 2017",
-      location: "Ann Arbor, Michigan",
-      description:
-        "Developed Super Graphic Air Traffic, a VR website made to introduce people to the world of air traffic controlling. This project was built completely using THREE.js as well as a node backend server.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/mhacks-9.png",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/threejs-planes",
-        },
-      ],
-    },
-    {
-      title: "StartHacks I",
-      dates: "March 4th - 5th, 2017",
-      location: "Waterloo, Ontario",
-      description:
-        "Developed at StartHacks 2017, Recipic is a mobile app which allows you to take pictures of ingredients around your house, and it will recognize those ingredients using ClarifAI image recognition API and return possible recipes to make. Recipic recieved 1st place at the hackathon for best pitch and hack.",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/starthacks.png",
-      win: "1st Place Winner",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
-      links: [
-        {
-          title: "Source (Mobile)",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/mattBlackDesign/recipic-ionic",
-        },
-        {
-          title: "Source (Server)",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/mattBlackDesign/recipic-rails",
-        },
-      ],
-    },
-    {
-      title: "QHacks II",
-      dates: "February 3rd - 5th, 2017",
-      location: "Kingston, Ontario",
-      description:
-        "Developed a mobile game which enables city-wide manhunt with random lobbies",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/qhacks.png",
-      mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2017/white.svg",
-      links: [
-        {
-          title: "Source (Mobile)",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/dillionverma/human-huntr-react-native",
-        },
-        {
-          title: "Source (API)",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/mattBlackDesign/human-huntr-rails",
-        },
-      ],
-    },
-    {
-      title: "Terrible Hacks V",
-      dates: "November 26th, 2016",
-      location: "Waterloo, Ontario",
-      description:
-        "Developed a mock of Windows 11 with interesting notifications and functionality",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/terrible-hacks-v.png",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/justinmichaud/TerribleHacks2016-Windows11",
-        },
-      ],
-    },
-    {
-      title: "Portal Hackathon",
-      dates: "October 29, 2016",
-      location: "Kingston, Ontario",
-      description:
-        "Developed an internal widget for uploading assignments using Waterloo's portal app",
-      image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/portal-hackathon.png",
-      links: [
-        {
-          title: "Source",
-          icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/UWPortalSDK/crowmark",
+          href: "https://synapex.co.zw",
         },
       ],
     },
